@@ -53,7 +53,7 @@ Foram feitos alguns "desafios" de forma indireta na "[5° Aula] Funcionalidades 
 - [ ] JEST - TDD(Test-Driven Development)
 - [ ] ESLint e Prettier (Padrão de Codigo)
 - [ ] Autenticação JWT
-- [x] <a href="/">Styled-Components</a>
+- [x] <a href="https://github.com/JNCJcoder/rs-projetos/commit/ed88f888cf3dde3314f706ce604eae216638d57d">Styled-Components</a>
 
 <br>
 
