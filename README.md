@@ -52,7 +52,7 @@ Foram feitos alguns "desafios" de forma indireta na "[5° Aula] Funcionalidades 
 
 - [x] <a href="https://github.com/JNCJcoder/rs-projetos/commit/03686bb1c77f52f6aee6f7c8a8923199c74a902e">JEST - TDD(Test-Driven Development)</a>
 - [x] <a href="https://github.com/JNCJcoder/rs-projetos/commit/03686bb1c77f52f6aee6f7c8a8923199c74a902e">ESLint e Prettier (Padrão de Codigo)</a>
-- [ ] Autenticação JWT
+- [x] <a href="/">Autenticação JWT</a>
 - [x] <a href="https://github.com/JNCJcoder/rs-projetos/commit/ed88f888cf3dde3314f706ce604eae216638d57d">Styled-Components</a>
 
 <br>
