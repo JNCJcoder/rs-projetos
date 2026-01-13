@@ -2,5 +2,5 @@
 
 ## 📝 Trilhas
 
-- [x] [Trilha Starter](https://www.github.com/JNCJcoder/rs-projetos/NLW1/Starter).
-- [x] [Trilha Booster](https://www.github.com/JNCJcoder/rs-projetos/NLW1/Booster).
+- [x] [Trilha Starter](https://www.github.com/JNCJcoder/rs-projetos/tree/main/NLW1/Starter).
+- [x] [Trilha Booster](https://www.github.com/JNCJcoder/rs-projetos/tree/main/NLW1/Booster).
