@@ -1,5 +1,7 @@
 # Projetos da RocketSeat 🚀
 
+<img src="./.github/projetos-rs.webp" style="width:500px">
+
 Projetos feitos por mim durante meus estudos com a RocketSeat.
 
 ## 📝 Projetos
